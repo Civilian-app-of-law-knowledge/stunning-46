@@ -1,0 +1,198 @@
+/**
+ * Comprehensive legal search data: all 50 states + federal
+ * legislature/statute URLs, court record systems, legal research portals,
+ * and document type categories.
+ */
+
+// ── Federal Legal Research Portals ─────────────────────────────────────
+export const FEDERAL_LAW_PORTALS = [
+  { name: "U.S. Code (Congress.gov)", desc: "Official text of all federal statutes", url: "https://uscode.house.gov/", category: "statutes" },
+  { name: "Cornell LII - U.S. Code", desc: "Free, well-organized federal law database", url: "https://www.law.cornell.edu/uscode/text", category: "statutes" },
+  { name: "Justia - Federal Law", desc: "Searchable federal statutes and regulations", url: "https://law.justia.com/codes/us/", category: "statutes" },
+  { name: "FindLaw - U.S. Code", desc: "Thomson Reuters federal statute lookup", url: "https://codes.findlaw.com/us/", category: "statutes" },
+  { name: "Code of Federal Regulations (eCFR)", desc: "All federal agency regulations", url: "https://www.ecfr.gov/", category: "regulations" },
+  { name: "Federal Register", desc: "Daily federal government proceedings & rules", url: "https://www.federalregister.gov/", category: "regulations" },
+  { name: "Congress.gov - Legislation", desc: "Track bills, resolutions, and amendments", url: "https://www.congress.gov/", category: "legislation" },
+  { name: "GovInfo.gov", desc: "Official U.S. Government publications", url: "https://www.govinfo.gov/", category: "publications" },
+];
+
+export const FEDERAL_CASE_PORTALS = [
+  { name: "PACER", desc: "Official federal court electronic records system — all federal case filings", url: "https://pacer.uscourts.gov/", category: "primary" },
+  { name: "CourtListener / RECAP", desc: "Free access to millions of federal court opinions and filings", url: "https://www.courtlistener.com/", category: "free" },
+  { name: "Google Scholar - Case Law", desc: "Free searchable database of federal and state court opinions", url: "https://scholar.google.com/", category: "free" },
+  { name: "Justia - Case Law", desc: "Free federal case law search with full text opinions", url: "https://law.justia.com/cases/federal/", category: "free" },
+  { name: "FindLaw - Cases & Codes", desc: "Federal court opinions searchable by circuit", url: "https://caselaw.findlaw.com/", category: "free" },
+  { name: "U.S. Supreme Court Opinions", desc: "Official Supreme Court opinion archive", url: "https://www.supremecourt.gov/opinions/opinions.aspx", category: "primary" },
+  { name: "Federal Judicial Center", desc: "Research & education arm of the federal judiciary", url: "https://www.fjc.gov/", category: "research" },
+];
+
+export const FEDERAL_DOCUMENT_PORTALS = [
+  { name: "PACER - Documents", desc: "Access motions, briefs, orders, and all federal court filings", url: "https://pacer.uscourts.gov/", category: "filings" },
+  { name: "RECAP Archive", desc: "Free archive of PACER documents uploaded by users", url: "https://www.courtlistener.com/recap/", category: "filings" },
+  { name: "U.S. Courts Forms", desc: "Official court forms for federal proceedings", url: "https://www.uscourts.gov/forms/", category: "forms" },
+  { name: "Federal Rules of Procedure", desc: "Civil, criminal, appellate & evidence rules", url: "https://www.law.cornell.edu/rules", category: "rules" },
+];
+
+// ── All 50 State Legislature / Statute URLs ────────────────────────────
+export const STATE_STATUTE_PORTALS = [
+  { state: "Alabama", abbr: "AL", url: "http://alisondb.legislature.state.al.us/alison/codeofalabama/1975/coatoc.htm", desc: "Code of Alabama" },
+  { state: "Alaska", abbr: "AK", url: "https://www.akleg.gov/basis/statutes.asp", desc: "Alaska Statutes" },
+  { state: "Arizona", abbr: "AZ", url: "https://www.azleg.gov/arstitle/", desc: "Arizona Revised Statutes" },
+  { state: "Arkansas", abbr: "AR", url: "https://www.arkleg.state.ar.us/Bureau/Legal", desc: "Arkansas Code" },
+  { state: "California", abbr: "CA", url: "https://leginfo.legislature.ca.gov/faces/codes.xhtml", desc: "California Codes" },
+  { state: "Colorado", abbr: "CO", url: "https://leg.colorado.gov/colorado-revised-statutes", desc: "Colorado Revised Statutes" },
+  { state: "Connecticut", abbr: "CT", url: "https://www.cga.ct.gov/current/pub/titles.htm", desc: "Connecticut General Statutes" },
+  { state: "Delaware", abbr: "DE", url: "https://delcode.delaware.gov/", desc: "Delaware Code" },
+  { state: "Florida", abbr: "FL", url: "http://www.leg.state.fl.us/statutes/", desc: "Florida Statutes" },
+  { state: "Georgia", abbr: "GA", url: "https://www.legis.ga.gov/legislation/codes", desc: "Official Code of Georgia" },
+  { state: "Hawaii", abbr: "HI", url: "https://www.capitol.hawaii.gov/docs/HRS.htm", desc: "Hawaii Revised Statutes" },
+  { state: "Idaho", abbr: "ID", url: "https://legislature.idaho.gov/statutesrules/idstat/", desc: "Idaho Statutes" },
+  { state: "Illinois", abbr: "IL", url: "https://www.ilga.gov/legislation/ilcs/ilcs.asp", desc: "Illinois Compiled Statutes" },
+  { state: "Indiana", abbr: "IN", url: "https://iga.in.gov/laws/current/ic/", desc: "Indiana Code" },
+  { state: "Iowa", abbr: "IA", url: "https://www.legis.iowa.gov/law/iowaCode", desc: "Iowa Code" },
+  { state: "Kansas", abbr: "KS", url: "https://www.kslegislature.org/li/b2023_24/statute/", desc: "Kansas Statutes" },
+  { state: "Kentucky", abbr: "KY", url: "https://apps.legislature.ky.gov/law/statutes/", desc: "Kentucky Revised Statutes" },
+  { state: "Louisiana", abbr: "LA", url: "https://www.legis.la.gov/legis/LawSearch.aspx", desc: "Louisiana Revised Statutes" },
+  { state: "Maine", abbr: "ME", url: "https://legislature.maine.gov/statutes/", desc: "Maine Revised Statutes" },
+  { state: "Maryland", abbr: "MD", url: "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText", desc: "Maryland Code" },
+  { state: "Massachusetts", abbr: "MA", url: "https://malegislature.gov/Laws/GeneralLaws/", desc: "Massachusetts General Laws" },
+  { state: "Michigan", abbr: "MI", url: "http://www.legislature.mi.gov/(S(blank))/mileg.aspx?page=getObject&objectName=mcl-chap1", desc: "Michigan Compiled Laws" },
+  { state: "Minnesota", abbr: "MN", url: "https://www.revisor.mn.gov/statutes/", desc: "Minnesota Statutes" },
+  { state: "Mississippi", abbr: "MS", url: "https://law.justia.com/codes/mississippi/", desc: "Mississippi Code" },
+  { state: "Missouri", abbr: "MO", url: "https://revisor.mo.gov/main/Home.aspx", desc: "Missouri Revised Statutes" },
+  { state: "Montana", abbr: "MT", url: "https://leg.mt.gov/bills/mca/", desc: "Montana Code Annotated" },
+  { state: "Nebraska", abbr: "NE", url: "https://nebraskalegislature.gov/laws/browse-statutes.php", desc: "Nebraska Revised Statutes" },
+  { state: "Nevada", abbr: "NV", url: "https://www.leg.state.nv.us/NRS/", desc: "Nevada Revised Statutes" },
+  { state: "New Hampshire", abbr: "NH", url: "https://www.gencourt.state.nh.us/rsa/html/NHTOC.htm", desc: "New Hampshire Revised Statutes" },
+  { state: "New Jersey", abbr: "NJ", url: "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=templates&fn=default.htm&vid=Publish:10.1048/Enu", desc: "New Jersey Statutes" },
+  { state: "New Mexico", abbr: "NM", url: "https://nmonesource.com/nmos/nmsa/en/nav.do", desc: "New Mexico Statutes" },
+  { state: "New York", abbr: "NY", url: "https://www.nysenate.gov/legislation/laws/CONSOLIDATED", desc: "New York Consolidated Laws" },
+  { state: "North Carolina", abbr: "NC", url: "https://www.ncleg.gov/Laws/GeneralStatuteSections", desc: "NC General Statutes" },
+  { state: "North Dakota", abbr: "ND", url: "https://www.ndlegis.gov/general-information/north-dakota-century-code", desc: "ND Century Code" },
+  { state: "Ohio", abbr: "OH", url: "https://codes.ohio.gov/ohio-revised-code", desc: "Ohio Revised Code" },
+  { state: "Oklahoma", abbr: "OK", url: "https://www.oscn.net/applications/oscn/Index.asp?ftdb=STOKST&level=1", desc: "Oklahoma Statutes" },
+  { state: "Oregon", abbr: "OR", url: "https://www.oregonlegislature.gov/bills_laws/Pages/ORS.aspx", desc: "Oregon Revised Statutes" },
+  { state: "Pennsylvania", abbr: "PA", url: "https://www.legis.state.pa.us/cfdocs/legis/LI/Public/cons_index.cfm", desc: "Pennsylvania Consolidated Statutes" },
+  { state: "Rhode Island", abbr: "RI", url: "http://webserver.rilegislature.gov/Statutes/", desc: "RI General Laws" },
+  { state: "South Carolina", abbr: "SC", url: "https://www.scstatehouse.gov/code/statmast.php", desc: "SC Code of Laws" },
+  { state: "South Dakota", abbr: "SD", url: "https://sdlegislature.gov/Statutes/Codified_Laws/", desc: "SD Codified Laws" },
+  { state: "Tennessee", abbr: "TN", url: "https://www.capitol.tn.gov/legislation/tca.html", desc: "Tennessee Code Annotated" },
+  { state: "Texas", abbr: "TX", url: "https://statutes.capitol.texas.gov/", desc: "Texas Statutes" },
+  { state: "Utah", abbr: "UT", url: "https://le.utah.gov/xcode/code.html", desc: "Utah Code" },
+  { state: "Vermont", abbr: "VT", url: "https://legislature.vermont.gov/statutes/", desc: "Vermont Statutes" },
+  { state: "Virginia", abbr: "VA", url: "https://law.lis.virginia.gov/vacode/", desc: "Code of Virginia" },
+  { state: "Washington", abbr: "WA", url: "https://apps.leg.wa.gov/rcw/", desc: "Revised Code of Washington" },
+  { state: "West Virginia", abbr: "WV", url: "https://www.wvlegislature.gov/wvcode/code.cfm", desc: "West Virginia Code" },
+  { state: "Wisconsin", abbr: "WI", url: "https://docs.legis.wisconsin.gov/statutes", desc: "Wisconsin Statutes" },
+  { state: "Wyoming", abbr: "WY", url: "https://wyoleg.gov/StateStatutes", desc: "Wyoming Statutes" },
+];
+
+// ── All 50 State Court Record Systems ──────────────────────────────────
+export const STATE_COURT_PORTALS = [
+  { state: "Alabama", abbr: "AL", url: "https://pa.alacourt.com/", desc: "Alacourt court case lookup" },
+  { state: "Alaska", abbr: "AK", url: "https://records.courts.alaska.gov/eaccess/home.page.2", desc: "CourtView case search" },
+  { state: "Arizona", abbr: "AZ", url: "https://www.azcourts.gov/AZCourts/PublicAccess", desc: "AZ Courts public access" },
+  { state: "Arkansas", abbr: "AR", url: "https://caseinfo.arcourts.gov/cconnect/PROD/public/ck_public_qry_main.cp_main_idx", desc: "AR case info" },
+  { state: "California", abbr: "CA", url: "https://www.courts.ca.gov/find-my-court.htm", desc: "CA Courts case search by county" },
+  { state: "Colorado", abbr: "CO", url: "https://www.courts.state.co.us/dockets/index.cfm", desc: "CO Courts docket search" },
+  { state: "Connecticut", abbr: "CT", url: "https://www.jud.ct.gov/jud2.htm", desc: "CT Judicial Branch case lookup" },
+  { state: "Delaware", abbr: "DE", url: "https://courts.delaware.gov/", desc: "DE Courts search" },
+  { state: "Florida", abbr: "FL", url: "https://www.flcourts.gov/", desc: "FL Courts case search by county" },
+  { state: "Georgia", abbr: "GA", url: "https://www.georgiacourts.gov/", desc: "GA Courts records" },
+  { state: "Hawaii", abbr: "HI", url: "https://www.courts.state.hi.us/", desc: "HI Judiciary case search" },
+  { state: "Idaho", abbr: "ID", url: "https://mycourts.idaho.gov/", desc: "ID Courts online search" },
+  { state: "Illinois", abbr: "IL", url: "https://www.illinoiscourts.gov/", desc: "IL Courts case lookup" },
+  { state: "Indiana", abbr: "IN", url: "https://public.courts.in.gov/mycase/", desc: "IN Mycase search" },
+  { state: "Iowa", abbr: "IA", url: "https://www.iowacourts.gov/for-the-public/court-case-information", desc: "IA Courts case info" },
+  { state: "Kansas", abbr: "KS", url: "https://www.kscourts.org/Cases-Opinions", desc: "KS Courts case search" },
+  { state: "Kentucky", abbr: "KY", url: "https://kcoj.kycourts.net/", desc: "KY CourtNet case search" },
+  { state: "Louisiana", abbr: "LA", url: "https://www.lacourt.com/", desc: "LA Court case records" },
+  { state: "Maine", abbr: "ME", url: "https://www.courts.maine.gov/courts/case-lookup.html", desc: "ME Courts case lookup" },
+  { state: "Maryland", abbr: "MD", url: "https://casesearch.courts.state.md.us/casesearch/", desc: "MD Case Search" },
+  { state: "Massachusetts", abbr: "MA", url: "https://www.mass.gov/orgs/trial-court", desc: "MA Trial Court case lookup" },
+  { state: "Michigan", abbr: "MI", url: "https://courts.michigan.gov/case-search", desc: "MI Courts case search" },
+  { state: "Minnesota", abbr: "MN", url: "https://www.mncourts.gov/Access-Case-Records.aspx", desc: "MN Courts access records" },
+  { state: "Mississippi", abbr: "MS", url: "https://courts.ms.gov/", desc: "MS Courts case records" },
+  { state: "Missouri", abbr: "MO", url: "https://www.courts.mo.gov/casenet/", desc: "MO CaseNet" },
+  { state: "Montana", abbr: "MT", url: "https://courts.mt.gov/courts/search", desc: "MT Courts case search" },
+  { state: "Nebraska", abbr: "NE", url: "https://www.nebraska.gov/justice/case-search.cgi", desc: "NE JUSTICE case search" },
+  { state: "Nevada", abbr: "NV", url: "https://www.nvbar.org/", desc: "NV Courts search" },
+  { state: "New Hampshire", abbr: "NH", url: "https://www.courts.nh.gov/", desc: "NH Courts case lookup" },
+  { state: "New Jersey", abbr: "NJ", url: "https://portal.njcourts.gov/webe6/", desc: "NJ Courts eCourts" },
+  { state: "New Mexico", abbr: "NM", url: "https://caselookup.nmcourts.gov/caselookup/", desc: "NM Courts case lookup" },
+  { state: "New York", abbr: "NY", url: "https://iapps.courts.state.ny.us/webcivil/FCASMain", desc: "NY eCourts case search" },
+  { state: "North Carolina", abbr: "NC", url: "https://www.nccourts.gov/court-dates-calendars-and-ும", desc: "NC Courts case search" },
+  { state: "North Dakota", abbr: "ND", url: "https://www.ndcourts.gov/", desc: "ND Courts case search" },
+  { state: "Ohio", abbr: "OH", url: "https://www.supremecourt.ohio.gov/JCS/caseno/default.asp", desc: "OH Courts case search" },
+  { state: "Oklahoma", abbr: "OK", url: "https://www.oscn.net/dockets/", desc: "OK OSCN docket search" },
+  { state: "Oregon", abbr: "OR", url: "https://www.courts.oregon.gov/services/online/pages/default.aspx", desc: "OR Courts online records" },
+  { state: "Pennsylvania", abbr: "PA", url: "https://ujsportal.pacourts.us/", desc: "PA Unified Judicial System portal" },
+  { state: "Rhode Island", abbr: "RI", url: "https://www.courts.ri.gov/", desc: "RI Courts case search" },
+  { state: "South Carolina", abbr: "SC", url: "https://www.sccourts.org/caseSearch/", desc: "SC Courts case search" },
+  { state: "South Dakota", abbr: "SD", url: "https://ujs.sd.gov/CaseSearch.aspx", desc: "SD UJS case search" },
+  { state: "Tennessee", abbr: "TN", url: "https://www.tncourts.gov/", desc: "TN Courts case search" },
+  { state: "Texas", abbr: "TX", url: "https://www.txcourts.gov/case-search/", desc: "TX Courts case search" },
+  { state: "Utah", abbr: "UT", url: "https://www.utcourts.gov/cal/", desc: "UT Courts case search" },
+  { state: "Vermont", abbr: "VT", url: "https://www.vermontjudiciary.org/", desc: "VT Judiciary case search" },
+  { state: "Virginia", abbr: "VA", url: "https://www.vacourts.gov/caseinfo/home.html", desc: "VA Courts case info" },
+  { state: "Washington", abbr: "WA", url: "https://dockets.courts.wa.gov/", desc: "WA Courts docket search" },
+  { state: "West Virginia", abbr: "WV", url: "http://www.courtswv.gov/", desc: "WV Courts case records" },
+  { state: "Wisconsin", abbr: "WI", url: "https://wcca.wicourts.gov/", desc: "WI CCAP case search" },
+  { state: "Wyoming", abbr: "WY", url: "https://www.courts.state.wy.us/", desc: "WY Courts case search" },
+];
+
+// ── Legal Status Check Resources ───────────────────────────────────────
+export const LEGAL_STATUS_RESOURCES = [
+  { name: "VINELink - Case Status", desc: "Nationwide victim notification & offender status tracking", url: "https://www.vinelink.com/", category: "case-status" },
+  { name: "PACER - Case Tracker", desc: "Track federal case status changes and filings", url: "https://pacer.uscourts.gov/", category: "case-status" },
+  { name: "NSOPW - Sex Offender Registry", desc: "National Sex Offender Public Website", url: "https://www.nsopw.gov/", category: "registry" },
+  { name: "FBI NICS Check", desc: "National background check system info", url: "https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/ucr/nics", category: "background" },
+  { name: "NCIC Database Info", desc: "National Crime Information Center — warrants, stolen property, etc.", url: "https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/ucr/ncic", category: "warrants" },
+];
+
+// ── Document Type Categories ───────────────────────────────────────────
+export const DOCUMENT_TYPES = [
+  { type: "Motions", desc: "Requests filed by attorneys to the court (motion to dismiss, suppress, continue, etc.)", icon: "doc.text" as const },
+  { type: "Briefs", desc: "Written legal arguments submitted to the court by attorneys", icon: "doc.richtext" as const },
+  { type: "Orders", desc: "Official court rulings and directives from the judge", icon: "checkmark.seal" as const },
+  { type: "Opinions", desc: "Written explanations of a court's decision and legal reasoning", icon: "text.book.closed" as const },
+  { type: "Complaints / Indictments", desc: "Documents that formally charge someone with a crime or start a civil suit", icon: "exclamationmark.triangle" as const },
+  { type: "Discovery Documents", desc: "Evidence exchanged between prosecution and defense before trial", icon: "folder" as const },
+  { type: "Plea Agreements", desc: "Written agreements between defendant and prosecution for a guilty plea", icon: "signature" as const },
+  { type: "Sentencing Documents", desc: "Pre-sentence reports, sentencing memorandums, and judgment of conviction", icon: "gavel" as const },
+  { type: "Transcripts", desc: "Written records of court hearings and trial proceedings", icon: "doc.plaintext" as const },
+  { type: "Appellate Filings", desc: "Briefs and records filed during appeals", icon: "arrow.up.doc" as const },
+];
+
+// ── Search Tips By Category ────────────────────────────────────────────
+export const SEARCH_TIPS = {
+  laws: [
+    "Search by statute number (e.g., 18 U.S.C. 922) for exact federal laws",
+    "Use keywords like 'assault,' 'theft,' or 'DUI' with your state name",
+    "Cornell LII is the best free resource for federal statutes",
+    "State legislature sites have the most current version of state laws",
+    "Check both the statute AND the annotations for case interpretations",
+  ],
+  cases: [
+    "PACER is required for federal court documents — sign up for an account",
+    "CourtListener/RECAP has millions of free federal filings",
+    "Google Scholar Case Law is completely free with full text opinions",
+    "Search by case number (e.g., 2:24-cr-00123) for exact case lookup",
+    "Search by party name (last name, first name) for broader results",
+    "State court systems vary — some are free, some charge per search",
+  ],
+  documents: [
+    "PACER charges $0.10 per page, capped at $3.00 per document",
+    "RECAP (via CourtListener) has many PACER docs available for free",
+    "Ask your attorney for copies of all filings — it's your right",
+    "Many courts have a clerk's office where you can view documents in person for free",
+    "Sealed documents are restricted — you'll need a court order to access them",
+  ],
+  status: [
+    "VINELink provides real-time notifications when an offender's status changes",
+    "Contact the clerk of court directly for the most accurate case status",
+    "Many states have online portals where you can check your own case status",
+    "Warrant searches: contact your local courthouse or use your state's judicial portal",
+    "Background checks: you have the right to dispute any inaccurate information",
+  ],
+};
