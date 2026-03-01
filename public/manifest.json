@@ -1,0 +1,87 @@
+{
+  "name": "Civilian Law of Knowledge",
+  "short_name": "CivLawKnow",
+  "description": "A comprehensive civilian-accessible justice platform to educate the public on legal rights, help families locate and support incarcerated loved ones, track law changes, and provide AI-powered legal information.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#C9A24D",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/assets/images/icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/images/favicon.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["education", "reference", "utilities"],
+  "screenshots": [
+    {
+      "src": "/assets/images/screenshot-1.png",
+      "sizes": "1170x2532",
+      "type": "image/png",
+      "label": "Home screen showing quick access to legal resources"
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "Search Inmate",
+      "short_name": "Search",
+      "description": "Find inmates by name or case number",
+      "url": "/search",
+      "icons": [
+        {
+          "src": "/assets/images/icon.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Know Your Rights",
+      "short_name": "Rights",
+      "description": "Learn about your legal rights",
+      "url": "/rights",
+      "icons": [
+        {
+          "src": "/assets/images/icon.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Family Support",
+      "short_name": "Family",
+      "description": "Resources for families of incarcerated individuals",
+      "url": "/family",
+      "icons": [
+        {
+          "src": "/assets/images/icon.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "AI Assistant",
+      "short_name": "Ask AI",
+      "description": "Get answers to legal questions",
+      "url": "/assistant",
+      "icons": [
+        {
+          "src": "/assets/images/icon.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ],
+  "lang": "en-US",
+  "dir": "ltr",
+  "scope": "/"
+}
